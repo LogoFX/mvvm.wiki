@@ -7,7 +7,7 @@ You will find here various examples of using the command, ranging from the simpl
 ***
 
 
-The package contains two parts: **Core** which supports .NETStandard 1.3 and 2.0 **Platform** which contains platform-specific assemblies. The supported platforms include: .NET, and UWP.
+The package contains two parts: **Core** which supports .NETStandard 2.0 and **Platform** which contains platform-specific assemblies. The supported platforms include: .NET Framework 4.6+, .NET Core 3.1+, .NET 5.
 
 # Bootstrapping
 
